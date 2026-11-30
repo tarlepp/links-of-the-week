@@ -71,6 +71,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
     * [Week 46](#week-46)
     * [Week 47](#week-47)
     * [Week 48](#week-48)
+    * [Week 49](#week-49)
   * [Authors](#authors)
   * [License](#license)
 
@@ -411,7 +412,11 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 ### Week 48
 
-- https://spatie.be/blog/ray-is-getting-rusty
+- [Ray is getting rusty!](https://spatie.be/blog/ray-is-getting-rusty)
+
+### Week 49
+
+- [Software for an audience of one](https://joppe.dev/2026/11/28/software-for-an-audience-of-one/)
 
 
 ## Authors
