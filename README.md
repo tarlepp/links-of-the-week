@@ -417,7 +417,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 ### Week 49
 
 - [Software for an audience of one](https://joppe.dev/2026/11/28/software-for-an-audience-of-one/)
-- []The #SymfonyCon is finished. Here are my top 5 talks(https://phpc.social/@loicfaugeron/117704048567012355)
+- [The #SymfonyCon is finished. Here are my top 5 talks](https://phpc.social/@loicfaugeron/117704048567012355)
+- [Introducing Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust)
 
 
 ## Authors
