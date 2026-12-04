@@ -420,7 +420,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 - [The #SymfonyCon is finished. Here are my top 5 talks](https://phpc.social/@loicfaugeron/117704048567012355)
 - [Introducing Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust)
 - [Change the status code on exceptions in Symfony](https://skoop.dev/blog/2026/12/04/change-the-status-code-on-exceptions-in-symfony/)
-
+- [Does writing quality affect AI accuracy?](https://caseyrfsmith.github.io/luciddocs/)
 
 ## Authors
 
