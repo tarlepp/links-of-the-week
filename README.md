@@ -422,6 +422,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 - [Change the status code on exceptions in Symfony](https://skoop.dev/blog/2026/12/04/change-the-status-code-on-exceptions-in-symfony/)
 - [Does writing quality affect AI accuracy?](https://caseyrfsmith.github.io/luciddocs/)
 - [Beyond Mocks](https://imenezzine.github.io/symfony-con-warsaw-2026/#/)
+- [Terminal2Shell](https://terminal2shell.com/)
 
 ## Authors
 
