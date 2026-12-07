@@ -72,6 +72,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
     * [Week 47](#week-47)
     * [Week 48](#week-48)
     * [Week 49](#week-49)
+    * [Week 50](#week-50)
   * [Authors](#authors)
   * [License](#license)
 
@@ -423,6 +424,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 - [Does writing quality affect AI accuracy?](https://caseyrfsmith.github.io/luciddocs/)
 - [Beyond Mocks](https://imenezzine.github.io/symfony-con-warsaw-2026/#/)
 - [Terminal2Shell](https://terminal2shell.com/)
+
+### Week 50
 
 ## Authors
 
