@@ -428,6 +428,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 ### Week 50
 
 - [Meat proxy or builder?](https://joppe.dev/2026/12/03/meat-proxy-or-builder/)
+- [gh-stack](https://github.com/github/gh-stack)
 
 ## Authors
 
