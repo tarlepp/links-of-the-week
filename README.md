@@ -73,6 +73,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
     * [Week 48](#week-48)
     * [Week 49](#week-49)
     * [Week 50](#week-50)
+    * [Week 51](#week-51)
   * [Authors](#authors)
   * [License](#license)
 
@@ -431,6 +432,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 - [gh-stack](https://github.com/github/gh-stack)
 - [IR - Lightweight JIT Compilation Framework](https://github.com/dstogov/ir)
 - [Blazingly PHPast Symfony 8.2](https://gnugat.github.io/2026/12/09/blazingly-phpast-symfony-82.html)
+
+### Week 51
 
 ## Authors
 
