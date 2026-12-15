@@ -435,6 +435,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 ### Week 51
 
+- [The State of PHP 2026 Survey Results are In](https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/)
+
 ## Authors
 
 [Tarmo Leppänen](https://github.com/tarlepp)
