@@ -437,6 +437,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 - [The State of PHP 2026 Survey Results are In](https://thephp.foundation/blog/2026/12/14/the-state-of-php-2026-results-are-in/)
 - [Nativella turns any PHP application into a desktop or mobile app](https://blog.lyrixx.info/posts/nativella-turns-any-php-application-into-a-desktop-or-mobile-app/)
+- [PHP release status](https://nth-root.nl/en/php-release-status)
 
 ## Authors
 
