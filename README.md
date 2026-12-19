@@ -439,6 +439,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 - [Nativella turns any PHP application into a desktop or mobile app](https://blog.lyrixx.info/posts/nativella-turns-any-php-application-into-a-desktop-or-mobile-app/)
 - [PHP release status](https://nth-root.nl/en/php-release-status)
 - [We are not rewriting Yii3 in Rust](https://www.yiiframework.com/news/864/we-are-not-rewriting-yii3-in-rust)
+- [PHP comes to life again](https://medium.com/@gm.mohamedsamir/php-comes-to-life-again-bb1afd3590a0)
 
 ## Authors
 
