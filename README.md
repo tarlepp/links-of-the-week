@@ -446,6 +446,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 ### Week 52
 
+- [The PHP Runtime I Also Want to See (Part 1)](https://dev.to/yceruto/the-php-runtime-i-also-want-to-see-part-1-2oam)
+
 ## Authors
 
 [Tarmo Leppänen](https://github.com/tarlepp)
