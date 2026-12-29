@@ -75,6 +75,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
     * [Week 50](#week-50)
     * [Week 51](#week-51)
     * [Week 52](#week-52)
+    * [Week 53](#week-53)
   * [Authors](#authors)
   * [License](#license)
 
@@ -448,6 +449,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 - [The PHP Runtime I Also Want to See (Part 1)](https://dev.to/yceruto/the-php-runtime-i-also-want-to-see-part-1-2oam)
 - [Stop N+1 Queries Forever, Part 3: Top-N, Trees, Inheritance and the Serializer in Doctrine ORM 3.8](https://dev.to/mattleads/stop-n1-queries-forever-part-3-top-n-trees-inheritance-and-the-serializer-in-doctrine-orm-38-59o5)
+
+### Week 53
 
 ## Authors
 
