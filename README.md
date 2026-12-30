@@ -452,6 +452,8 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 ### Week 53
 
+- ['Democracy at all cost' in Cuba, Fidel Castro's daughter tells BBC](https://www.bbc.com/news/videos/cv622xy1pp6ko)
+
 ## Authors
 
 [Tarmo Leppänen](https://github.com/tarlepp)
