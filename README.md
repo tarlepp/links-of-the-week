@@ -454,6 +454,7 @@ If _you_ have some interesting links / articles feel free to make a pull request
 
 - ['Democracy at all cost' in Cuba, Fidel Castro's daughter tells BBC](https://www.bbc.com/news/videos/cv622xy1pp6ko)
 - [New in Doctrine MongoDB ODM 2.18 and DoctrineMongoDBBundle 5.7](https://www.doctrine-project.org/2026/12/28/new-in-mongodb-odm-2.18.html)
+- [Party Queue](https://party-queue.github.io/en/)
 
 ## Authors
 
